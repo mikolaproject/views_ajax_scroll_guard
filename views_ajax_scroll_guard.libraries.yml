@@ -1,0 +1,8 @@
+scroll_guard:
+  js:
+    js/views-ajax-scroll-guard.js: {}
+  dependencies:
+    - core/drupal
+    - core/drupal.ajax
+    - core/drupalSettings
+    - views/views.ajax

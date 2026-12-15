@@ -1,0 +1,6 @@
+views_ajax_scroll_guard.settings:
+  title: 'Views AJAX Scroll Guard'
+  description: 'Configure scroll behavior during Views AJAX updates.'
+  route_name: views_ajax_scroll_guard.settings
+  parent: system.admin_config_ui
+  weight: 10

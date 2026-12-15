@@ -1,0 +1,10 @@
+views_ajax_scroll_guard.settings:
+  type: config_object
+  label: 'Views AJAX Scroll Guard settings'
+  mapping:
+    mode:
+      type: string
+      label: 'Scroll behavior mode'
+    scroll_offset:
+      type: integer
+      label: 'Top offset in pixels when scrolling into view'

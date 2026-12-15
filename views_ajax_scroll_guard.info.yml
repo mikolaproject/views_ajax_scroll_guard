@@ -1,0 +1,8 @@
+name: 'Views AJAX Scroll Guard'
+type: module
+description: 'Prevents unwanted page scroll jumps and layout collapse during Views AJAX filtering and pagination.'
+package: Views
+core_version_requirement: ^10.3 || ^11 || ^12
+configure: views_ajax_scroll_guard.settings
+dependencies:
+  - drupal:views

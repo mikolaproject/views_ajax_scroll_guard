@@ -1,0 +1,7 @@
+views_ajax_scroll_guard.settings:
+  path: '/admin/config/user-interface/views-ajax-scroll-guard'
+  defaults:
+    _form: '\Drupal\views_ajax_scroll_guard\Form\SettingsForm'
+    _title: 'Views AJAX Scroll Guard'
+  requirements:
+    _permission: 'administer views'

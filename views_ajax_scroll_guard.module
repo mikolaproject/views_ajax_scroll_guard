@@ -1,0 +1,24 @@
+<?php
+
+/**
+ * @file
+ * Primary module hooks for Views AJAX Scroll Guard module.
+ */
+
+declare(strict_types=1);
+
+use Drupal\views\ViewExecutable;
+
+/**
+ * Implements hook_views_pre_render().
+ */
+function views_ajax_scroll_guard_views_pre_render(ViewExecutable $view): void {
+  if ($view->ajaxEnabled()) {
+    $config = \Drupal::config('views_ajax_scroll_guard.settings');
+    $view->element['#attached']['library'][] = 'views_ajax_scroll_guard/scroll_guard';
+    $view->element['#attached']['drupalSettings']['viewsAjaxScrollGuard'] = [
+      'mode' => $config->get('mode') ?? 'keep_position',
+      'scrollOffset' => (int) ($config->get('scroll_offset') ?? 24),
+    ];
+  }
+}
