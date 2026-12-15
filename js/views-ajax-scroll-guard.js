@@ -35,7 +35,7 @@
   if (Drupal.Ajax && !Drupal.Ajax.prototype.viewsScrollGuardPatched) {
     const originalBeforeSend = Drupal.Ajax.prototype.beforeSend;
 
-    Drupal.Ajax.prototype.beforeSend = function () {
+    Drupal.Ajax.prototype.beforeSend = function (...args) {
       const element = this.element;
       const url = this.options && this.options.url ? this.options.url : '';
       const isViewsAjax =
@@ -63,7 +63,7 @@
       }
 
       if (originalBeforeSend) {
-        originalBeforeSend.apply(this, arguments);
+        originalBeforeSend.apply(this, args);
       }
     };
 
